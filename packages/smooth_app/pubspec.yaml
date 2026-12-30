@@ -28,7 +28,7 @@ dependencies:
   flutter_secure_storage: 11.2.0
   hive: 2.2.3
   hive_flutter: 1.1.0
-  http: 1.6.0
+  http: 1.7.0
   http_parser: 4.1.2
   image_picker: 1.2.4
   image_size_getter: 2.4.1
